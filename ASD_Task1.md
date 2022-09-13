@@ -1,6 +1,6 @@
-#Advanced Software Design 2022
+# Advanced Software Design 2022
 
-##Task 1 - due 13/09/2022
+## Task 1 - due 13/09/2022
 
 **Team name**
 
