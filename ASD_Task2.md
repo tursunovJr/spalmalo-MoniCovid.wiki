@@ -13,6 +13,7 @@ MoniCovid
 - Sefa Shenlik
 
 **Product description**
+
 Nowadays, viruses appear to raise one of the most crucial problems mankind has to face.
 Outburst of coronavirus infection heaving lasted for approximately two years and a half (2019-2022) strengthened the need of monitoring individual’s health so that one keeps safe.
 MoniCovid is a client-server application aiming to help people track coronavirus situations on different scales.
@@ -44,6 +45,7 @@ Authorized.
 Administrator.
 1. **Make a query list**. Administrator can add a new query to the query list via GUI.
 2. **Manage database**. Administrator has full access rights to alter the database in accordance with updated data.
+3. **View all database tables**. Administrator can view all the data registered to the database, even if they are not available for the public.
 
 References:
 
