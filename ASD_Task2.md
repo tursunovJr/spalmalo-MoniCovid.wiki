@@ -2,17 +2,17 @@
 
 ## Task 2 - due 13/09/2022
 
-**Product name**
+### Product name
 
 MoniCovid
 
-**List of team members**
+### List of team members
 - Aleksandra Blinova
 - Anastasiia Namestnik
 - Jasur Tursunov
 - Sefa Shenlik
 
-**Product description**
+### Product description
 
 Nowadays, viruses appear to raise one of the most crucial problems mankind has to face.
 Outburst of coronavirus infection heaving lasted for approximately two years and a half (2019-2022) strengthened the need of monitoring individual’s health so that one keeps safe.
@@ -20,7 +20,7 @@ MoniCovid is a client-server application aiming to help people track coronavirus
 It is a website providing such opportunities as anonymously marking a user's health state regarding to COVID-19, investigating tendencies through queries to the coronavirus database and checking a percentage of infected neighbors.
 Consequently, MoniCovid will help not only be acknowledged of coronavirus spreading nearby, but also keep updated to the current situation worldwide.
 
-**Similar systems**
+### Similar systems
 - COVIDSafe app [2]
 - NHS Covid-19 [1]
 - Covid-19 Tracker [1]
@@ -29,7 +29,7 @@ Consequently, MoniCovid will help not only be acknowledged of coronavirus spread
 - CDC [1]
 - COVID Tracker app [3]
 
-**Feature list  (based on role model)**
+### Feature list  (based on role model)
 
 Unauthorized.
 1. **Registration**. Users can sign up for the app to create a personal account and get more options available.
@@ -47,7 +47,7 @@ Administrator.
 2. **Manage database**. Administrator has full access rights to alter the database in accordance with updated data.
 3. **View all database tables**. Administrator can view all the data registered to the database, even if they are not available for the public.
 
-References:
+### References
 
 [1] K. O'Mallie, "19 Apps Everyone Should Have On Their Phone During Coronavirus", ELLE, 2022. [Online]. Available: https://www.elle.com/uk/life-and-culture/g31895943/coronavirus-apps/. [Accessed: 12- Sep- 2022].
 
