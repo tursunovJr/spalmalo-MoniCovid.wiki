@@ -2,11 +2,11 @@
 
 ## Task 1 - due 13/09/2022
 
-**Team name**
+### Team name
 
 Spalmalo
 
-**Tools**
+### Tools
 - Github - https://github.com/tursunovJr/spalmalo-MoniCovid
 - Jira - https://spalmalo.atlassian.net/jira/software/projects/SPAL/boards/1
 - Wiki Github - https://github.com/tursunovJr/spalmalo-MoniCovid/wiki
