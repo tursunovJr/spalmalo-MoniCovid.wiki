@@ -40,4 +40,4 @@ Consequently, MoniCovid will help not only be acknowledged of coronavirus spread
 | ListQuery    | SU       | Queries                                        | Choose         |
 
 ### Domain model diagram. Class diagram
-![Class diagram - 1st DB](https://i.ibb.co/ssnk074/image-2022-10-05-093429225.png)
+![Class diagram](https://i.ibb.co/0tM80m3/image-2022-10-06-010938868.png)
