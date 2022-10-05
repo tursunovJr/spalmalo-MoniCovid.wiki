@@ -24,6 +24,8 @@ Consequently, MoniCovid will help not only be acknowledged of coronavirus spread
 
 ![Use case diagram](https://i.ibb.co/jw8Sqt5/image-2022-10-05-092317418.png)
 
+For more detailed use cases: http://tiny.cc/task5-docs-report
+
 ### Class candidates (problem domain)
 
 | Candidate    | Criteria | Stored Information                             | Operations     |
