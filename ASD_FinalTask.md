@@ -33,7 +33,7 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 
 ### Domain model diagram. Class diagram
 
-![Class diagram](https://i.ibb.co/ZL2QmFy/Class-Diagram-Final.png)
+![Class diagram](https://drive.google.com/file/d/1LA-bduGIrt_3UUTRqjZsA58g02SHXJdE/view?usp=sharing)
 
 ### Detailed behaviour
 
