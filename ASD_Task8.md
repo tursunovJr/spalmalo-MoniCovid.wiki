@@ -4,33 +4,63 @@
 
 ### Aleksandra Blinova
 
-#### Solution
+#### KWIC
 
-#### Comparison
+##### Solution
+
+##### Comparison
+
+#### Eight Queens Problem
+
+##### Solution
+
+##### Comparison
 
 ***
 
 ### Anastasiia Namestnik
 
-#### Solution
+#### KWIC
 
-#### Comparison
+##### Solution
+
+##### Comparison
+
+#### Eight Queens Problem
+
+##### Solution
+
+##### Comparison
 
 ***
 
 ### Jasur Tursunov
 
-#### Solution
+#### KWIC
 
-#### Comparison
+##### Solution
+
+##### Comparison
+
+#### Eight Queens Problem
+
+##### Solution
+
+##### Comparison
 
 ***
 
 ### Sefa Şenlik
 
-#### Solution
+#### KWIC
 
-##### Eight Queens Problem
+##### Solution
+
+##### Comparison
+
+#### Eight Queens Problem
+
+##### Solution
 
 ```python
 # This is a sample (not very clever) approach for the 8Q problem. 
@@ -117,4 +147,4 @@ Indexes of queens:
 ```
 
 
-#### Comparison
+##### Comparison
