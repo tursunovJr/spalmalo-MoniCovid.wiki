@@ -75,13 +75,14 @@ def diagonal_checker():
     for i in range(8):
         index2check = chess_board[i].index('Q')
         for j in range(8):
-            #left
             if (j-i) == 0:
                 continue
-            else:                
+            else:          
+                #left
                 if (index2check-abs(j-i)) >= 0:
                     if chess_board[j][index2check-abs(j-i)] == 'Q':
                         return False
+                #right
                 if (index2check+abs(j-i)) <= 7:
                     if chess_board[j][index2check+abs(j-i)] == 'Q':
                         return False
