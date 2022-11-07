@@ -149,8 +149,6 @@
 
 ### _Program.cs_
  
-namespace _8Queens
-{
    
     class Program
     {
@@ -165,7 +163,7 @@ namespace _8Queens
             Console.ReadKey(true);
         }
     }
-}
+
 ##### Comparison
 
 ***
