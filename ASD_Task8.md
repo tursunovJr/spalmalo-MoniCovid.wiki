@@ -389,6 +389,89 @@ _**One of the examples of my result:**_
 
 ##### Solution
 
+```python
+global unique_words
+unique_words = list()
+
+global max_length
+max_length = 0
+content = [["Office 2003 Timesaving Techniques for Dummies", 100344],
+           ["Microsoft Office Excel 2003 Inside Out", 18765],
+           ["Excel 2003 VBA Programmer's Reference", 3099]]
+
+from nltk.tokenize import word_tokenize
+
+def title_scanner(content):
+    global max_length
+    for line in content:
+        title = line[0]
+        # For further formatting
+        max_length = len(title) if len(title) > max_length else max_length
+        # ---
+        title_tokens = word_tokenize(title)
+        filtered_title = filter_title_words(title_tokens)
+        for word in filtered_title:
+            word_registry(word)
+
+import string
+from nltk.corpus import stopwords
+stop_words = set(stopwords.words('english'))
+                      
+def filter_title_words(title_tokens):
+    filtered_title = [w for w in title_tokens if not w.lower() in stop_words and 
+                                                 not w[0] in string.punctuation and
+                                                 not w[0].isdigit()]
+    return filtered_title   
+    
+def word_registry(word):
+    global unique_words
+    if unique_words.count(word) == 0:
+        unique_words.append(word)
+        
+def make_bold(text, word):
+    start = text.find(word)
+    text = text[:start] + '\033[1m' + word + '\033[0m' + text[start+len(word):]
+    return text, start
+        
+def formatter(text, word, index):   
+    bold_text, start_index = make_bold(text, unique)
+    return str(index) + ' '*(7 - len(str(index))) + "| " + ' '*(max_length - start_index - len(word)) + bold_text
+    
+title_scanner(content)
+unique_words = sorted(unique_words)
+print("UNIQUE WORDS:")
+print(unique_words)
+
+print()
+print("INDEX: ")
+print("Page # | Title")
+print('—'*125)
+for unique in unique_words:
+    for line in content:
+        if unique in line[0]:
+            print(formatter(line[0], unique, line[1]))
+```
+```
+UNIQUE WORDS:
+['Dummies', 'Excel', 'Inside', 'Microsoft', 'Office', 'Programmer', 'Reference', 'Techniques', 'Timesaving', 'VBA']
+
+INDEX: 
+Page # | Title
+_____________________________________________________________________________________________________________________________
+100344 | Office 2003 Timesaving Techniques for Dummies
+18765  |                        Microsoft Office Excel 2003 Inside Out
+3099   |                                         Excel 2003 VBA Programmer's Reference
+18765  |            Microsoft Office Excel 2003 Inside Out
+18765  |                                     Microsoft Office Excel 2003 Inside Out
+100344 |                                        Office 2003 Timesaving Techniques for Dummies
+18765  |                              Microsoft Office Excel 2003 Inside Out
+3099   |                     Excel 2003 VBA Programmer's Reference
+3099   |         Excel 2003 VBA Programmer's Reference
+100344 |             Office 2003 Timesaving Techniques for Dummies
+100344 |                        Office 2003 Timesaving Techniques for Dummies
+3099   |                                Excel 2003 VBA Programmer's Reference
+```
+
 ##### Comparison
 
 | Solver       | Method   | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
