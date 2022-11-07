@@ -9,13 +9,14 @@
 ##### Solution
 
 ```c# 
-namespace KWIC
-{
-    class Program
+class Program
     {
         static void Main(string[] args)
         {
-            string text = "KWIC is an acronym for Key Word In Context, the most common format for concordance lines) and the Wikipedia slogan in English (the free encyclopedia), searched against a Wikipedia page, might yield a KWIC index as follows. A KWIC index usually uses a wide layout to allow the display of maximum 'in context' information (not shown in the following example";
+            string text = "KWIC is an acronym for Key Word In Context, the most common format for concordance lines) " +
+                "and the Wikipedia slogan in English (the free encyclopedia), searched against a Wikipedia page, might " +
+                "yield a KWIC index as follows. A KWIC index usually uses a wide layout to allow the display of maximum " +
+                "'in context' information (not shown in the following example";
 
             var kwic = new KWIC(text);
 
@@ -177,11 +178,7 @@ namespace KWIC
                 return false;
             }
         }
-
-
     }
-       
-}
 ```
 
 ##### Comparison
