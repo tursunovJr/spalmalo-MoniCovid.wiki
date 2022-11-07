@@ -37,7 +37,9 @@
 
 ### _Checkerboard.cs_
 
-public class Checkerboard
+namespace _8Queens
+{
+    public class Checkerboard
     {
         public List<Queen> Queens;
         public List<int[,]> Results = new List<int[,]>();
@@ -145,6 +147,7 @@ public class Checkerboard
         }
     }
 
+}
 ### _Program.cs_
  
 namespace _8Queens
