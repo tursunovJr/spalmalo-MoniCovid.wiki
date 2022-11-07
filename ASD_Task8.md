@@ -14,116 +14,116 @@
 
 ##### Solution
 
-Class "Checkerboard.cs":
+### _Class "Checkerboard.cs":_
 
 
-    public class Checkerboard
-    {
-        public List<Queen> Queens;
-        public List<int[,]> Results = new List<int[,]>();
-        public int BoardSize { get; set; }
+   ` public class Checkerboard`
+    `{`
+        `public List<Queen> Queens;`
+        `public List<int[,]> Results = new List<int[,]>();`
+        `public int BoardSize { get; set; }`
 
    
-        public int[][,] SetQueens()
-        {
-            SetNextQueen(new List<Queen>(BoardSize), 0);
-            return Results.ToArray();
-        }
+        `public int[][,] SetQueens()`
+        `{`
+            `SetNextQueen(new List<Queen>(BoardSize), 0);`
+            `return Results.ToArray();`
+        `}`
 
-        public bool SetNextQueen(List<Queen> queens, int row)
-        {
-            bool ifQueenSet = false;
+        `public bool SetNextQueen(List<Queen> queens, int row)`
+        `{`
+            `bool ifQueenSet = false;`
 
-            for (int _row = row; _row < BoardSize; _row++)
-            {
-                for (int _column = 0; _column < BoardSize; _column++)
-                {
-                    Queen q = new Queen {Row= _row,Column= _column };
+            `for (int _row = row; _row < BoardSize; _row++)`
+            `{`
+                `for (int _column = 0; _column < BoardSize; _column++)`
+                `{`
+                    `Queen q = new Queen {Row= _row,Column= _column };`
                  
-                    if (queens.Count == 0)//Ставим фигурку в первую свободную клетку по тек строке
-                    {
-                        queens.Add(q);
-                        ifQueenSet = SetNextQueen(queens, row + 1);
-                    }
-                    else
-                    {
-                        bool hasCollision = false;
-                        foreach (Queen queen in queens)
-                        {
-                            if (queen.IfCollision(q))
-                            {
-                                hasCollision = true;
-                                break;
-                            }
-                        }
-                        if (!hasCollision)// Если фигурка атакует другую, тогда переставляем ее на следующую свободную клетку
-                        {
-                            queens.Add(q);
-                            ifQueenSet = SetNextQueen(queens, row + 1);
-                        }
-                    }
-                }
-                if (!ifQueenSet)//Если после обхода столбца, подходящей позиции размещения нет,
-                                      //тогда возвращаемся к предыдущей установленной фигурке и переставляем ее
-                {
+                    `if (queens.Count == 0)//Ставим фигурку в первую свободную клетку по тек строке`
+                    `{`
+                        `queens.Add(q);`
+                        `ifQueenSet = SetNextQueen(queens, row + 1);`
+                    `}`
+                    `else`
+                    `{`
+                        `bool hasCollision = false;`
+                        `foreach (Queen queen in queens)`
+                        `{`
+                            `if (queen.IfCollision(q))`
+                            `{`
+                                `hasCollision = true;`
+                                `break;`
+                            `}`
+                        `}`
+                        `if (!hasCollision)// Если фигурка атакует другую, тогда переставляем ее на следующую свободную клетку`
+                        `{`
+                            `queens.Add(q);`
+                            `ifQueenSet = SetNextQueen(queens, row + 1);`
+                        `}`
+                    `}`
+                `}`
+                `if (!ifQueenSet)//Если после обхода столбца, подходящей позиции размещения нет,`
+                                      `//тогда возвращаемся к предыдущей установленной фигурке и переставляем ее`
+                `{`
                    
                  
-                    if (queens.Count > 0)   // Если число установленных королев больше 0, возвращаемся
-                    {
-                        queens.RemoveAt(queens.Count - 1);
-                        return false;
-                    }
-                    return true;
-                }
-            }
+                    `if (queens.Count > 0)   // Если число установленных королев больше 0, возвращаемся`
+                    `{`
+                        `queens.RemoveAt(queens.Count - 1);`
+                        `return false;`
+                    `}`
+                    `return true;`
+                `}`
+            `}`
 
-            if (queens.Count == BoardSize)//Если количество фигурок равно размерности доски тогда данная доска является решением
-            {
-                Results.Add(MarkQueen(queens));
-                // Получив решение, возвращаемся назад, чтобы найти следующее решение
-                // После обхода столбца, если подходящей позиции размещения нет, возвращаемся назад
-                queens.RemoveAt(queens.Count - 1);
-                return false;
-            }
-            return true;
-        }
+            `if (queens.Count == BoardSize)//Если количество фигурок равно размерности доски тогда данная доска является решением`
+            `{`
+                `Results.Add(MarkQueen(queens));`
+                `// Получив решение, возвращаемся назад, чтобы найти следующее решение`
+                `// После обхода столбца, если подходящей позиции размещения нет, возвращаемся назад`
+                `queens.RemoveAt(queens.Count - 1);`
+                `return false;`
+            `}`
+            `return true;`
+        `}`
 
-        public int[,] MarkQueen(IEnumerable<Queen> queens)
-        {
-            int[,] result = new int[BoardSize, BoardSize];
+        `public int[,] MarkQueen(IEnumerable<Queen> queens)`
+        `{`
+            `int[,] result = new int[BoardSize, BoardSize];`
           
-            for (int i = 0; i < BoardSize; i++)
-            {
-                for (int j = 0; j < BoardSize; j++)
-                {
-                    result[i, j] = 0;
-                }
-            }
+            `for (int i = 0; i < BoardSize; i++)`
+            `{`
+                `for (int j = 0; j < BoardSize; j++)`
+                `{`
+                    `result[i, j] = 0;`
+                `}`
+            `}`
            
-            foreach (Queen queen in queens)
-            {
-                result[queen.Column, queen.Row] = 1;
-            }
+            `foreach (Queen queen in queens)`
+            `{`
+                `result[queen.Column, queen.Row] = 1;`
+            `}`
 
-            return result;
-        }
+            `return result;`
+        `}`
 
-        public static void PrintResult(int[,] resultBoard)
-        {
+        `public static void PrintResult(int[,] resultBoard)`
+        `{`
             
-            for (int i = 0; i < resultBoard.GetLongLength(0); i++)
-            {
-                for (int j = 0; j < resultBoard.GetLongLength(1); j++)
-                {
-                    Console.Write(resultBoard[i, j] == 0 ? "[.]" : "[Q]");
-                }
-                Console.WriteLine();
-            }
+            `for (int i = 0; i < resultBoard.GetLongLength(0); i++)`
+            `{`
+                `for (int j = 0; j < resultBoard.GetLongLength(1); j++)`
+                `{`
+                    `Console.Write(resultBoard[i, j] == 0 ? "[.]" : "[Q]");`
+                `}`
+                `Console.WriteLine();`
+            `}`
 
             
-            Console.WriteLine();
-        }
-    }
+            `Console.WriteLine();`
+        `}`
+    `}`
 
 
 ##### Comparison
