@@ -14,22 +14,22 @@
 
 ##### Solution
 
+### _Class "Queen.cs":_
 
-
-public class Queen
-    {
-        public int Row { get; set; }
-        public int Column { get; set; }
+`public class Queen`
+    `{`
+        `public int Row { get; set; }`
+        `public int Column { get; set; }`
   
-        public bool IfCollision(Queen nextQueen)//если королевы атакуют
-        {
-            return (
-                Row == nextQueen.Row ||
-                Column == nextQueen.Column ||
-                Math.Abs(Row - nextQueen.Row) == Math.Abs(Column - nextQueen.Column)//находятся на 1 диагонали
-                );
-        }
-    }
+        `public bool IfCollision(Queen nextQueen)//если королевы атакуют`
+        `{`
+            `return (`
+                `Row == nextQueen.Row ||`
+                `Column == nextQueen.Column ||`
+                `Math.Abs(Row - nextQueen.Row) == Math.Abs(Column - nextQueen.Column)//находятся на 1 диагонали`
+                `);`
+        `}`
+    `}`
 
 ### _Class "Checkerboard.cs":_
 
