@@ -16,22 +16,25 @@
 
 ### _Queen.cs_
 
-`namespace _8Queens`
-`{`
-    `public class Queen`
-    `{`
-        `public int Row { get; set; }`
-        `public int Column { get; set; }`
-        `public bool IfCollision(Queen nextQueen)`
-        `{`
-            `return (`
-                `Row == nextQueen.Row ||`
-                `Column == nextQueen.Column ||`
-                `Math.Abs(Row - nextQueen.Row) == Math.Abs(Column - nextQueen.Column)//находятся на 1 диагонали`
-                `);`
-        `}`
-    `}`
-`}`
+
+    public class Queen
+    {
+        public int Row { get; set; }
+        public int Column { get; set; }
+   
+
+        public bool IfCollision(Queen nextQueen)
+        {
+            return (
+                Row == nextQueen.Row ||
+                Column == nextQueen.Column ||
+                Math.Abs(Row - nextQueen.Row) == Math.Abs(Column - nextQueen.Column)//находятся на 1 диагонали
+                );
+        }
+
+       
+    }
+
 
 ### _Program.cs_
  
