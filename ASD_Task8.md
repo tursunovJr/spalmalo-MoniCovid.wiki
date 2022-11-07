@@ -15,7 +15,6 @@
 ##### Solution
 
 
-### _Class "Queen.cs":_
 
 public class Queen
     {
