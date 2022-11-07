@@ -14,6 +14,25 @@
 
 ##### Solution
 
+### _Queen.cs_
+
+namespace _8Queens
+{
+    public class Queen
+    {
+        public int Row { get; set; }
+        public int Column { get; set; }
+        public bool IfCollision(Queen nextQueen)
+        {
+            return (
+                Row == nextQueen.Row ||
+                Column == nextQueen.Column ||
+                Math.Abs(Row - nextQueen.Row) == Math.Abs(Column - nextQueen.Column)//находятся на 1 диагонали
+                );
+        }
+    }
+}
+
 ### _Program.cs_
  
 namespace _8Queens
@@ -28,14 +47,10 @@ namespace _8Queens
             foreach (int[,] result in results)
             {
                 Checkerboard.PrintResult(result);
-               
             }
-          
             Console.ReadKey(true);
-
         }
     }
-
 }
 ##### Comparison
 
