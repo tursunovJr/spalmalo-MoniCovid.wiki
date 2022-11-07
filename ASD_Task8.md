@@ -8,6 +8,181 @@
 
 ##### Solution
 
+```c# 
+namespace KWIC
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string text = "KWIC is an acronym for Key Word In Context, the most common format for concordance lines) and the Wikipedia slogan in English (the free encyclopedia), searched against a Wikipedia page, might yield a KWIC index as follows. A KWIC index usually uses a wide layout to allow the display of maximum 'in context' information (not shown in the following example";
+
+            var kwic = new KWIC(text);
+
+            var results = kwic.Concordance("KWIC");
+
+            foreach (var result in results)
+            {
+                Console.WriteLine(result);
+            }
+        }
+
+        public class KWIC
+        {
+            private readonly char[] signs;
+            public string OrginString { get; private set; }
+
+            public int ForwardMargin
+            {
+                get { return _forwardMargin; }
+                set
+                {
+
+                    _forwardMargin = value;
+                }
+            }
+            private int _forwardMargin = 0;
+
+            public int BackwardMargin
+            {
+                get { return _backwardMargin; }
+                set
+                {
+                    _backwardMargin = value;
+                }
+            }
+            private int _backwardMargin = 0;
+
+            private List<string> _wordList { get; set; }
+          
+            public struct WordSet
+            {
+                public string Word { get; set; }
+                public int Index { get; set; }
+            }
+            private List<WordSet> _wordSetList { get; set; } = new List<WordSet>();
+
+
+            public struct Signs
+            {
+                public static readonly char[] SignsTypes = { ' ', ',', '.', '\n' };
+            }
+
+
+            public KWIC(string text) : this(text, Signs.SignsTypes)
+            {
+            }
+
+            public KWIC(string text, char[] signs)
+            {
+
+                BackwardMargin = ForwardMargin = 35;
+                OrginString = text;
+                SplitWords(text);
+                this.signs = signs;
+            }
+
+            private void SplitWords(string text)
+            {
+                _wordList = text.Split(signs).ToList();
+
+                int idx = 0;
+                foreach (var word in _wordList)
+                {
+                    _wordSetList.Add(new WordSet
+                    {
+                        Index = idx++,
+                        Word = word
+                    });
+                }
+            }
+
+
+            public List<string> Concordance(string target)
+            {
+                var searchedWords =
+                    _wordSetList.Where(q => q.Word == target).ToList();
+
+                return searchedWords.Count == 0 ?
+                    null :
+                    searchedWords.Select(PrintLine).ToList();
+            }
+
+            private string PrintLine(WordSet wordSet)
+            {
+                var forwardwords = BuildForwardWords(wordSet, ForwardMargin);
+                var backwardWords = BuildBackwardWords(wordSet, BackwardMargin);
+
+                var line = new StringBuilder();
+                line.Append(forwardwords);
+                line.Append(wordSet.Word);
+                line.Append(backwardWords);
+                return line.ToString();
+            }
+
+            private string BuildForwardWords(WordSet wordSet, int forwardMargin)
+            {
+                int charCount = 0;
+                var forwardList = new List<string>();
+                for (var idx = wordSet.Index - 1; idx > 0; idx--)
+                {
+                    if (GetWords(idx, forwardMargin, forwardList, ref charCount)) break;
+                }
+                forwardList.Reverse();
+
+                var forwardStrBuilder = new StringBuilder();
+                for (var idx = 0; idx < forwardMargin - charCount; idx++)
+                {
+                    forwardStrBuilder.Append(" ");
+                }
+                foreach (var word in forwardList)
+                {
+                    forwardStrBuilder.Append(word);
+                    forwardStrBuilder.Append(" ");
+                }
+                return forwardStrBuilder.ToString();
+            }
+
+            private string BuildBackwardWords(WordSet wordSet, int backwardMargin)
+            {
+                int charCount = 0;
+                var backwardList = new List<string>();
+                for (var idx = wordSet.Index + 1; idx < _wordList.Count; idx++)
+                {
+                    if (GetWords(idx, backwardMargin, backwardList, ref charCount)) break;
+                }
+
+                var forwardStrBuilder = new StringBuilder();
+                forwardStrBuilder.Append(" ");
+                foreach (var word in backwardList)
+                {
+                    forwardStrBuilder.Append(word);
+                    forwardStrBuilder.Append(" ");
+                }
+                for (var idx = 0; idx < backwardMargin - charCount - 1; idx++)
+                {
+                    forwardStrBuilder.Append(" ");
+                }
+                return forwardStrBuilder.ToString();
+            }
+
+            private bool GetWords(int idx, int charLimit, List<string> wordList, ref int charCount)
+            {
+                var word = _wordList[idx];
+                var count = charCount + word.Length + 1;
+                if (count > charLimit)
+                    return true;
+                charCount = count;
+                wordList.Add(word);
+                return false;
+            }
+        }
+
+
+    }
+       
+}
+```
 
 ##### Comparison
 
