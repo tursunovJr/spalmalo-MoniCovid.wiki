@@ -37,8 +37,7 @@
 
 ### _Checkerboard.cs_
 
-namespace _8Queens
-{
+
     public class Checkerboard
     {
         public List<Queen> Queens;
@@ -147,7 +146,7 @@ namespace _8Queens
         }
     }
 
-}
+
 ### _Program.cs_
  
 namespace _8Queens
