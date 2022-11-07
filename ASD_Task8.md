@@ -13,12 +13,10 @@
 #### Eight Queens Problem
 
 ##### Solution
-using System;
-using System.Collections.Generic;
-using System.Text;
 
-namespace _8Queens
-{
+Class "Checkerboard.cs":
+
+
     public class Checkerboard
     {
         public List<Queen> Queens;
@@ -127,7 +125,6 @@ namespace _8Queens
         }
     }
 
-}
 
 ##### Comparison
 
