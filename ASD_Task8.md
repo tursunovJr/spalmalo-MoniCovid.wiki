@@ -13,7 +13,11 @@
 #### Eight Queens Problem
 
 ##### Solution
- class Program
+ 
+namespace _8Queens
+{
+   
+    class Program
     {
         static void Main(string[] args)
         {
@@ -30,6 +34,7 @@
         }
     }
 
+}
 ##### Comparison
 
 ***
