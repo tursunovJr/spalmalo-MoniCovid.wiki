@@ -220,6 +220,11 @@
 
 ##### Comparison
 
+| Solver       | Method   | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ------------ | -------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Person 1     | Method 1 | +                   | -                   | +                        | +           | -     |
+| Person 2     | Method 2 | -                   | +                   | -                        | -           | +     |
+
 #### Eight Queens Problem
 
 ##### Solution
@@ -328,5 +333,9 @@ Indexes of queens:
 Time spent:  14.671864999999798
 ```
 
-
 ##### Comparison
+
+| Solver       | Method   | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ------------ | -------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Person 1     | Method 1 | +                   | -                   | +                        | +           | -     |
+| Person 2     | Method 2 | -                   | +                   | -                        | -           | +     |
