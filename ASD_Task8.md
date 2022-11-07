@@ -20,7 +20,7 @@ class Program
 
             var kwic = new KWIC(text);
 
-            var results = kwic.Concordance("KWIC");
+            var results = kwic.Find("KWIC");
 
             foreach (var result in results)
             {
@@ -31,37 +31,37 @@ class Program
         public class KWIC
         {
             private readonly char[] signs;
-            public string OrginString { get; private set; }
+            public string OldText { get; private set; }
 
-            public int ForwardMargin
+            public int LeftPadding
             {
-                get { return _forwardMargin; }
+                get { return leftPadding; }
                 set
                 {
 
-                    _forwardMargin = value;
+                    leftPadding = value;
                 }
             }
-            private int _forwardMargin = 0;
+            private int leftPadding = 0;
 
-            public int BackwardMargin
+            public int RightPadding
             {
-                get { return _backwardMargin; }
+                get { return rightPadding; }
                 set
                 {
-                    _backwardMargin = value;
+                    rightPadding = value;
                 }
             }
-            private int _backwardMargin = 0;
+            private int rightPadding = 0;
 
-            private List<string> _wordList { get; set; }
+            private List<string> listofwords { get; set; }
           
-            public struct WordSet
+            public struct WordStructure
             {
                 public string Word { get; set; }
                 public int Index { get; set; }
             }
-            private List<WordSet> _wordSetList { get; set; } = new List<WordSet>();
+            private List<WordStructure> _wordSetList { get; set; } = new List<WordStructure>();
 
 
             public struct Signs
@@ -77,20 +77,20 @@ class Program
             public KWIC(string text, char[] signs)
             {
 
-                BackwardMargin = ForwardMargin = 35;
-                OrginString = text;
-                SplitWords(text);
+                RightPadding = LeftPadding = 35;
+                OldText = text;
+                DivideWords(text);
                 this.signs = signs;
             }
 
-            private void SplitWords(string text)
+            private void DivideWords(string text)
             {
-                _wordList = text.Split(signs).ToList();
+                listofwords = text.Split(signs).ToList();
 
                 int idx = 0;
-                foreach (var word in _wordList)
+                foreach (var word in listofwords)
                 {
-                    _wordSetList.Add(new WordSet
+                    _wordSetList.Add(new WordStructure
                     {
                         Index = idx++,
                         Word = word
@@ -99,20 +99,20 @@ class Program
             }
 
 
-            public List<string> Concordance(string target)
+            public List<string> Find(string target)
             {
                 var searchedWords =
                     _wordSetList.Where(q => q.Word == target).ToList();
 
                 return searchedWords.Count == 0 ?
                     null :
-                    searchedWords.Select(PrintLine).ToList();
+                    searchedWords.Select(PrintReadyLine).ToList();
             }
 
-            private string PrintLine(WordSet wordSet)
+            private string PrintReadyLine(WordStructure wordSet)
             {
-                var forwardwords = BuildForwardWords(wordSet, ForwardMargin);
-                var backwardWords = BuildBackwardWords(wordSet, BackwardMargin);
+                var forwardwords = ForwardWords(wordSet, LeftPadding);
+                var backwardWords = BackWords(wordSet, RightPadding);
 
                 var line = new StringBuilder();
                 line.Append(forwardwords);
@@ -121,60 +121,60 @@ class Program
                 return line.ToString();
             }
 
-            private string BuildForwardWords(WordSet wordSet, int forwardMargin)
+            private string ForwardWords(WordStructure wordStructure, int leftPadding)
             {
                 int charCount = 0;
                 var forwardList = new List<string>();
-                for (var idx = wordSet.Index - 1; idx > 0; idx--)
+                for (var idx = wordStructure.Index - 1; idx > 0; idx--)
                 {
-                    if (GetWords(idx, forwardMargin, forwardList, ref charCount)) break;
+                    if (MakeNecessaryStrings(idx, leftPadding, forwardList, ref charCount)) break;
                 }
                 forwardList.Reverse();
 
-                var forwardStrBuilder = new StringBuilder();
-                for (var idx = 0; idx < forwardMargin - charCount; idx++)
+                var stringBuilder = new StringBuilder();
+                for (var idx = 0; idx < leftPadding - charCount; idx++)
                 {
-                    forwardStrBuilder.Append(" ");
+                    stringBuilder.Append(" ");
                 }
                 foreach (var word in forwardList)
                 {
-                    forwardStrBuilder.Append(word);
-                    forwardStrBuilder.Append(" ");
+                    stringBuilder.Append(word);
+                    stringBuilder.Append(" ");
                 }
-                return forwardStrBuilder.ToString();
+                return stringBuilder.ToString();
             }
 
-            private string BuildBackwardWords(WordSet wordSet, int backwardMargin)
+            private string BackWords(WordStructure wordStructure, int rightPadding)
             {
                 int charCount = 0;
                 var backwardList = new List<string>();
-                for (var idx = wordSet.Index + 1; idx < _wordList.Count; idx++)
+                for (var idx = wordStructure.Index + 1; idx < listofwords.Count; idx++)
                 {
-                    if (GetWords(idx, backwardMargin, backwardList, ref charCount)) break;
+                    if (MakeNecessaryStrings(idx, rightPadding, backwardList, ref charCount)) break;
                 }
 
-                var forwardStrBuilder = new StringBuilder();
-                forwardStrBuilder.Append(" ");
+                var stringBuilder = new StringBuilder();
+                stringBuilder.Append(" ");
                 foreach (var word in backwardList)
                 {
-                    forwardStrBuilder.Append(word);
-                    forwardStrBuilder.Append(" ");
+                    stringBuilder.Append(word);
+                    stringBuilder.Append(" ");
                 }
-                for (var idx = 0; idx < backwardMargin - charCount - 1; idx++)
+                for (var idx = 0; idx < rightPadding - charCount - 1; idx++)
                 {
-                    forwardStrBuilder.Append(" ");
+                    stringBuilder.Append(" ");
                 }
-                return forwardStrBuilder.ToString();
+                return stringBuilder.ToString();
             }
 
-            private bool GetWords(int idx, int charLimit, List<string> wordList, ref int charCount)
+            private bool MakeNecessaryStrings(int idx, int limit, List<string> listwithwords, ref int charCount)
             {
-                var word = _wordList[idx];
+                var word = listofwords[idx];
                 var count = charCount + word.Length + 1;
-                if (count > charLimit)
+                if (count > limit)
                     return true;
                 charCount = count;
-                wordList.Add(word);
+                listwithwords.Add(word);
                 return false;
             }
         }
