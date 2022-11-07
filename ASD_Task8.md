@@ -226,12 +226,15 @@
 
 ```python
 # This is a sample (not very clever) approach for the 8Q problem. 
-# The logic is very similar to bogo sort algorithm:
-# The program randomly puts one queen on each row, then checks if they are non-attacking queens.
+# The program checks every possible placement to find out if this particular placement have any non-attacking queens.
 
-import random
+import time 
 
-def random_placement():
+start = time.perf_counter()
+
+global chess_board
+
+def placer(placement_list):
     global chess_board
     chess_board = [['*', '*', '*', '*', '*', '*', '*', '*'],
                    ['*', '*', '*', '*', '*', '*', '*', '*'],
@@ -241,8 +244,8 @@ def random_placement():
                    ['*', '*', '*', '*', '*', '*', '*', '*'],
                    ['*', '*', '*', '*', '*', '*', '*', '*'],
                    ['*', '*', '*', '*', '*', '*', '*', '*']]
-    for i in range(8):
-        chess_board[i][random.randint(0,7)] = 'Q'
+    for i in range(8):       
+        chess_board[i][placement_list[i]] = 'Q'
         
 def placement_checker():
     if vertical_checker():
@@ -269,43 +272,60 @@ def diagonal_checker():
         for j in range(8):
             if (j-i) == 0:
                 continue
-            else:          
-                #left
+            else:        
+                #left        
                 if (index2check-abs(j-i)) >= 0:
                     if chess_board[j][index2check-abs(j-i)] == 'Q':
                         return False
-                #right
+                #right    
                 if (index2check+abs(j-i)) <= 7:
                     if chess_board[j][index2check+abs(j-i)] == 'Q':
                         return False
     return True
     
-random_placement()    
-while not placement_checker():
-    random_placement()
+correct_placements = list()
+for r0 in range(8):
+    for r1 in range(8):
+        if r0 != r1:
+            for r2 in range(8):
+                if r1 != r2:
+                    for r3 in range(8):
+                        if r2 != r3:
+                            for r4 in range(8):
+                                if r3 != r4:
+                                    for r5 in range(8):
+                                        if r4 != r5:
+                                            for r6 in range(8):
+                                                if r5 != r6:
+                                                    for r7 in range(8):
+                                                        if r6 != r7:
+                                                            placer([r0, r1, r2, r3, r4, r5, r6, r7])
+                                                            if placement_checker():
+                                                                correct_placements.append([r0, r1, r2, r3, r4, r5, r6, r7])
 
-print("Chess board:")
-for i in range(8):
-    print(chess_board[i])
-
-indexes_of_queens = list()
-for i in range(8):
-    indexes_of_queens.append(chess_board[i].index('Q'))
 print("Indexes of queens:")
-print(indexes_of_queens)
+for placement in correct_placements:
+    print(placement)
+    
+end = time.perf_counter()
+print("Time spent: ", end-start)
 ```
 ```
-Chess board:
-['*', '*', '*', 'Q', '*', '*', '*', '*']
-['*', 'Q', '*', '*', '*', '*', '*', '*']
-['*', '*', '*', '*', '*', '*', '*', 'Q']
-['*', '*', '*', '*', 'Q', '*', '*', '*']
-['*', '*', '*', '*', '*', '*', 'Q', '*']
-['Q', '*', '*', '*', '*', '*', '*', '*']
-['*', '*', 'Q', '*', '*', '*', '*', '*']
-['*', '*', '*', '*', '*', 'Q', '*', '*']
 Indexes of queens:
-[3, 1, 7, 4, 6, 0, 2, 5]
+[0, 4, 7, 5, 2, 6, 1, 3]
+[0, 5, 7, 2, 6, 3, 1, 4]
+[0, 6, 3, 5, 7, 1, 4, 2]
+[0, 6, 4, 7, 1, 3, 5, 2]
+[1, 3, 5, 7, 2, 0, 6, 4]
+[1, 4, 6, 0, 2, 7, 5, 3]
+[1, 4, 6, 3, 0, 7, 5, 2]
+[1, 5, 0, 6, 3, 7, 2, 4]
+[1, 5, 7, 2, 0, 3, 6, 4]
+...
+[7, 1, 4, 2, 0, 6, 3, 5]
+[7, 2, 0, 5, 1, 4, 6, 3]
+[7, 3, 0, 2, 5, 1, 6, 4]
+Time spent:  14.671864999999798
 ```
 
 
