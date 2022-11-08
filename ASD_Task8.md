@@ -481,6 +481,11 @@ print_chessboard()
 
 ##### Comparison
 
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik            | Implicit Invocation | +                   | -                   | +                        | -           | -     |
+| Anastasiia Namestnik   | Shared Data         | -                   | -                   | +                        | +           | -     |
+
 ***
 
 ### Jasur Tursunov
