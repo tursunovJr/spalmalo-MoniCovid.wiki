@@ -703,7 +703,7 @@ if __name__ == "__main__":
 
 | Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
 | ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Jasur Tursunov         | N-gramm method      | -                   | +                   | +                        | -           | -     |
+| Jasur Tursunov         | Shared Data         | -                   | +                   | +                        | -           | -     |
 | Anastasia Namestnik    | Shared Data         | +                   | +                   | -                        | +           | +     |
 
 
@@ -790,6 +790,11 @@ main()
 ```
 
 ##### Comparison
+
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Jasur Tursunov         | Shared Data         | +                   | +                   | +                        | +           | -     |
+| Aleksandra Blinova     | Abstract Data Types | +                   | +                   | -                        | -           | +     |
 
 ***
 
