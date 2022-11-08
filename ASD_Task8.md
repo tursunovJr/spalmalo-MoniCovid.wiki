@@ -405,6 +405,65 @@ print_kwic(res)
 
 ##### Solution
 
+##### 8Queens.py
+
+```python
+
+# Number of queens
+N = 8
+
+# NxN chessboard
+chessboard = [[0] * N for _ in range(N)]
+
+def check_attack(i, j):
+    # Vertical and horizontal directions
+    for k in range(0, N):
+        if chessboard[i][k] == 1 or chessboard[k][j] == 1:
+            return True
+    # Diagonal direction
+    for k in range(0, N):
+        for l in range(0, N):
+            if (k + l == i + j) or (k - l == i - j):
+                if chessboard[k][l] == 1:
+                    return True
+    return False
+
+
+def play(count):
+    if count == 0:
+        return True
+    for i in range(0, N):
+        for j in range(0, N):
+            if not check_attack(i, j) and chessboard[i][j] != 1:
+                chessboard[i][j] = 1
+                if play(count - 1) == True:
+                    return True
+                chessboard[i][j] = 0
+
+    return False
+
+
+def print_chessboard():
+    for i in chessboard:
+        print(i)
+
+play(N)
+print_chessboard()
+
+```
+
+##### Result of Eight Queens Problem
+```
+[1, 0, 0, 0, 0, 0, 0, 0]
+[0, 0, 0, 0, 1, 0, 0, 0]
+[0, 0, 0, 0, 0, 0, 0, 1]
+[0, 0, 0, 0, 0, 1, 0, 0]
+[0, 0, 1, 0, 0, 0, 0, 0]
+[0, 0, 0, 0, 0, 0, 1, 0]
+[0, 1, 0, 0, 0, 0, 0, 0]
+[0, 0, 0, 1, 0, 0, 0, 0]
+```
+
 ##### Comparison
 
 ***
