@@ -183,6 +183,11 @@ class Program
 
 ##### Comparison
 
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik            | Abstract Data Types | +                   | -                   | +                        | +           | -     |
+| Aleksandra Blinova     | Shared Data         | -                   | +                   | -                        | -           | +     |
+
 #### Eight Queens Problem
 
 ##### Solution
@@ -400,6 +405,11 @@ print_kwic(res)
 ```
 
 ##### Comparison
+
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik            | Abstract Data Types | +                   | -                   | +                        | +           | -     |
+| Anastasiia Namestnik   | Shared Data         | -                   | +                   | -                        | -           | +     |
 
 #### Eight Queens Problem
 
