@@ -480,6 +480,84 @@ print_chessboard()
 
 ##### Solution
 
+```python
+N = 8
+#x == j; y == i
+def check_row(row):
+    for i in row:
+        if i == 1:
+            return False
+    return True 
+ 
+def check_column(matrix, y):
+    for i in range(N):
+        if matrix[i][y] == 1:
+            return False
+    return True
+
+def check_diagonal(matrix, x, y):
+    for j in range(N):
+        if j == y:
+            continue
+        else:        
+            index = x - abs(j-y)        
+            if index >= 0:
+                if matrix[j][index] == 1:
+                    return False
+            index = x + abs(j-y)    
+            if index <= N - 1:
+                if matrix[j][index] == 1:
+                    return False
+    return True
+
+def print_matrix(matrix): 
+    for i in range(N):
+        for j in range(N):
+            print(matrix[i][j], end = " ")
+        print() 
+
+def solve_with_backtracking(matrix, column):
+    if column >= N:
+        return True
+    for i in range(N):
+  
+        if check_row(matrix[i]) and check_column(matrix,column) and check_diagonal(matrix, column, i):
+            matrix[i][column] = 1
+  
+            if solve_with_backtracking(matrix, column + 1) == True:
+                return True
+            matrix[i][column] = 0
+    return False
+
+def main():
+    matrix = [[0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0, 0]]
+    if solve_with_backtracking(matrix, 0) == False:
+        print ("Solution does not exist")
+        return False
+    print_matrix(matrix)
+    return True
+
+main()
+```
+##### Output
+```
+1 0 0 0 0 0 0 0 
+0 0 0 0 0 0 1 0 
+0 0 0 0 1 0 0 0 
+0 0 0 0 0 0 0 1 
+0 1 0 0 0 0 0 0 
+0 0 0 1 0 0 0 0 
+0 0 0 0 0 1 0 0 
+0 0 1 0 0 0 0 0 
+```
+
 ##### Comparison
 
 ***
