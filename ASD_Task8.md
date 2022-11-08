@@ -564,6 +564,7 @@ async def eight_queens(filename):
     print("Time spent: ", round(end-start, 7))
     
 loop = asyncio.get_event_loop()
+# usual_suspects.txt contains the indexes of queens on different rows and columns
 loop.run_until_complete(eight_queens("usual_suspects"))
 loop.close()    
 ```
@@ -594,10 +595,11 @@ INDEXES OF QUEENS
 ======================
 Time spent:  0.4016748
 ```
+Link to [usual_suspects.txt](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/usual_suspects.txt)
 
 ##### Comparison
 
-| Solver       | Method   | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ------------ | -------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Person 1     | Method 1 | +                   | -                   | +                        | +           | -     |
-| Person 2     | Method 2 | -                   | +                   | -                        | -           | +     |
+| Solver       | Method       | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ------------ | ------------ | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik  | Event-driven | +                   | -                   | +                        | +           | -     |
+| Person 2     | Method 2     | -                   | +                   | -                        | -           | +     |
