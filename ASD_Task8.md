@@ -703,8 +703,8 @@ if __name__ == "__main__":
 
 | Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
 | ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Jasur Tursunov         | Shared Data         | -                   | +                   | +                        | -           | -     |
-| Anastasia Namestnik    | Shared Data         | +                   | +                   | -                        | +           | +     |
+| Jasur Tursunov         | Shared Data         | +                   | +                   | -                        | -           | -     |
+| Sefa Şenlik            | Abstract Data Types | +                   | -                   | -                        | +           | +     |
 
 
 #### Eight Queens Problem
