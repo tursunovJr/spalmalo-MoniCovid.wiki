@@ -701,6 +701,12 @@ if __name__ == "__main__":
 ```
 ##### Comparison
 
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Jasur Tursunov         | N-gramm method      | -                   | +                   | +                        | -           | -     |
+| Anastasia Namestnik    | Shared Data         | +                   | +                   | -                        | +           | +     |
+
+
 #### Eight Queens Problem
 
 ##### Solution
