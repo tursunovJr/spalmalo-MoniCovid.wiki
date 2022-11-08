@@ -354,6 +354,11 @@ _**One of the examples of my result:**_
 
 ##### Comparison
 
+| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Aleksandra Blinova     | Abstract Data Types | +                   | -                   | +                        | +           | -     |
+| Anastasiia Namestnik   | Shared Data         | -                   | +                   | -                        | -           | +     |
+
 ***
 
 ### Anastasiia Namestnik
