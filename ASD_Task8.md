@@ -807,6 +807,7 @@ Discovered solutions: 92
 Checked possibilities: 16777216
 ```
 Link to [usual_suspects.txt](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/usual_suspects.txt)
+Link to [all_placements.txt (7z)](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/all_placements.7z)
 
 ##### Comparison
 
