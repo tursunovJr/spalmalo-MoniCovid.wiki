@@ -617,7 +617,7 @@ Page # | Title
 
 ```python
 # This is a sample (not very clever) approach for the 8Q problem. 
-# The program checks every possible placement, with queens on different rows and columns,
+# The program checks every possible placement, with queens on different columns,
 # to find out if this particular placement have any non-attacking queens.
 
 import time
@@ -640,8 +640,9 @@ async def placer(placement_list):
     for i in range(8):       
         chess_board[i][int(placement_list[i])] = 'Q'
         
-async def placement_checker():
-    if await vertical_checker():
+async def placement_checker(line):
+    if await vertical_checker(line):
+        await placer(line)
         if await diagonal_checker():
             return True
         else:
@@ -649,14 +650,11 @@ async def placement_checker():
     else:
         return False
 
-async def vertical_checker():
-    global chess_board
-    for i in range(8):
-        index2check = chess_board[i].index('Q')
-        for j in range(8):
-            if i != j and chess_board[j][index2check] == 'Q':
-                return False
-    return True
+async def vertical_checker(line):
+    if len(set(line)) != len(line):
+        return False
+    else:
+        return True
 
 async def diagonal_checker():
     global chess_board
@@ -681,8 +679,7 @@ async def eight_queens(filename):
     correct_placements = list()
     placements_file = open(filename + ".txt","r")
     for line in placements_file:
-        await placer(line)
-        if await placement_checker():
+        if await placement_checker(line):
             correct_placements.append(line)
 
     print('\n' + "INDEXES OF QUEENS")
@@ -694,10 +691,12 @@ async def eight_queens(filename):
     
     print("======================")
     print("Time spent: ", round(end-start, 7))
+    print("Discovered solutions:", len(correct_placements))
     
 loop = asyncio.get_event_loop()
+# all_placements.txt contains the indexes of queens on different rows
 # usual_suspects.txt contains the indexes of queens on different rows and columns
-loop.run_until_complete(eight_queens("usual_suspects"))
+loop.run_until_complete(eight_queens("all_placements"))
 loop.close()    
 ```
 ```
@@ -724,8 +723,10 @@ INDEXES OF QUEENS
 
 73025164
 
-======================
-Time spent:  0.4016748
+=====================
+Time spent: 9.3009027
+Discovered solutions: 92 
+Checked possibilities: 16777216
 ```
 Link to [usual_suspects.txt](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/usual_suspects.txt)
 
