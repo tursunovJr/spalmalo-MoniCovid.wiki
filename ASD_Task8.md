@@ -485,15 +485,17 @@ Page # | Title
 
 ```python
 # This is a sample (not very clever) approach for the 8Q problem. 
-# The program checks every possible placement to find out if this particular placement have any non-attacking queens.
+# The program checks every possible placement, with queens on different rows and columns,
+# to find out if this particular placement have any non-attacking queens.
 
-import time 
+import time
+import asyncio
 
 start = time.perf_counter()
 
 global chess_board
 
-def placer(placement_list):
+async def placer(placement_list):
     global chess_board
     chess_board = [['*', '*', '*', '*', '*', '*', '*', '*'],
                    ['*', '*', '*', '*', '*', '*', '*', '*'],
@@ -504,18 +506,18 @@ def placer(placement_list):
                    ['*', '*', '*', '*', '*', '*', '*', '*'],
                    ['*', '*', '*', '*', '*', '*', '*', '*']]
     for i in range(8):       
-        chess_board[i][placement_list[i]] = 'Q'
+        chess_board[i][int(placement_list[i])] = 'Q'
         
-def placement_checker():
-    if vertical_checker():
-        if diagonal_checker():
+async def placement_checker():
+    if await vertical_checker():
+        if await diagonal_checker():
             return True
         else:
             return False
     else:
         return False
 
-def vertical_checker():
+async def vertical_checker():
     global chess_board
     for i in range(8):
         index2check = chess_board[i].index('Q')
@@ -524,7 +526,7 @@ def vertical_checker():
                 return False
     return True
 
-def diagonal_checker():
+async def diagonal_checker():
     global chess_board
     for i in range(8):
         index2check = chess_board[i].index('Q')
@@ -541,50 +543,56 @@ def diagonal_checker():
                     if chess_board[j][index2check+abs(j-i)] == 'Q':
                         return False
     return True
-    
-correct_placements = list()
-for r0 in range(8):
-    for r1 in range(8):
-        if r0 != r1:
-            for r2 in range(8):
-                if r1 != r2:
-                    for r3 in range(8):
-                        if r2 != r3:
-                            for r4 in range(8):
-                                if r3 != r4:
-                                    for r5 in range(8):
-                                        if r4 != r5:
-                                            for r6 in range(8):
-                                                if r5 != r6:
-                                                    for r7 in range(8):
-                                                        if r6 != r7:
-                                                            placer([r0, r1, r2, r3, r4, r5, r6, r7])
-                                                            if placement_checker():
-                                                                correct_placements.append([r0, r1, r2, r3, r4, r5, r6, r7])
 
-print("Indexes of queens:")
-for placement in correct_placements:
-    print(placement)
+
+async def eight_queens(filename):
+    correct_placements = list()
+    placements_file = open(filename + ".txt","r")
+    for line in placements_file:
+        await placer(line)
+        if await placement_checker():
+            correct_placements.append(line)
+
+    print('\n' + "INDEXES OF QUEENS")
+    print("=================" + '\n')
+    for placement in correct_placements:
+        print(placement)
+        
+    end = time.perf_counter()
     
-end = time.perf_counter()
-print("Time spent: ", end-start)
+    print("======================")
+    print("Time spent: ", round(end-start, 7))
+    
+loop = asyncio.get_event_loop()
+loop.run_until_complete(eight_queens("usual_suspects"))
+loop.close()    
 ```
 ```
-Indexes of queens:
-[0, 4, 7, 5, 2, 6, 1, 3]
-[0, 5, 7, 2, 6, 3, 1, 4]
-[0, 6, 3, 5, 7, 1, 4, 2]
-[0, 6, 4, 7, 1, 3, 5, 2]
-[1, 3, 5, 7, 2, 0, 6, 4]
-[1, 4, 6, 0, 2, 7, 5, 3]
-[1, 4, 6, 3, 0, 7, 5, 2]
-[1, 5, 0, 6, 3, 7, 2, 4]
-[1, 5, 7, 2, 0, 3, 6, 4]
+INDEXES OF QUEENS
+=================
+
+04752613
+
+05726314
+
+06357142
+
+06471352
 ...
-[7, 1, 4, 2, 0, 6, 3, 5]
-[7, 2, 0, 5, 1, 4, 6, 3]
-[7, 3, 0, 2, 5, 1, 6, 4]
-Time spent:  14.671864999999798
+63175024
+
+64205713
+
+71306425
+
+71420635
+
+72051463
+
+73025164
+
+======================
+Time spent:  0.4016748
 ```
 
 ##### Comparison
