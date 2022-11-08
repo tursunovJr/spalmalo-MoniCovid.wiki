@@ -357,6 +357,48 @@ _**One of the examples of my result:**_
 
 ##### Solution
 
+###### kwic.py
+
+```python
+
+text = "KWIC is an acronym for Key Word In Context, the most common format for concordance lines) " + \
+                "and the Wikipedia slogan in English (the free encyclopedia), " + \
+                "searched against a Wikipedia page, might " + \
+                "yield a KWIC index as follows. " + \
+                "A KWIC index usually uses a wide layout to allow the display of maximum " + \
+                "'in context' information (not shown in the following example)"
+
+def kwic(text):
+    # List of words
+    words = text.split()
+
+    # List of n-grams
+    ngrams = [words[i:i+5] for i in range(len(words)-4)]
+
+    # Dictionary of n-grams, indexed by the middle word
+    kwicdict = {}
+    for n in ngrams:
+        if n[2] not in kwicdict:
+            kwicdict[n[2]] = [n]
+        else:
+            kwicdict[n[2]].append(n)
+    return kwicdict      
+
+def print_kwic(kwicdict):
+    # Output formatting
+    word_to_centralize = list(sorted(kwicdict))[-1]
+    for key in sorted(kwicdict): 
+        for value in kwicdict[key]:
+           output = ' '.join(value[:2]).rjust(20) + ' ' + \
+                    ' '.join(value[2].center(len(word_to_centralize) + 6)) + ' ' + \
+                    ' '.join(value[3:])
+           print(output)
+
+res = kwic(text)
+print_kwic(res)
+
+```
+
 ##### Comparison
 
 #### Eight Queens Problem
