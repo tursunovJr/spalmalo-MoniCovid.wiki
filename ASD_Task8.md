@@ -699,12 +699,6 @@ if __name__ == "__main__":
     print(result_text)
     
 ```
-##### Output
-```
-Sed ut perspiciatis, unde omnis iste ... neque porro quisquam est, qui dolorem ipsum, quia dolor sit amet consectetur ... illum, qui dolorem eum fugiat, quo voluptas nulla pariatur? ... praesentium voluptatum deleniti atque corrupti, quos dolores et quas molestias excepturi ... eligendi optio, cumque nihil impedit, quo minus id, quod maxime placeat, facere possimus, omnis ... repudiandae sint et molestiae non recusandae. ... maiores alias consequatur aut perferendis doloribus asperiores repellat.
-```
-
-
 ##### Comparison
 
 #### Eight Queens Problem
