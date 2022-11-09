@@ -931,7 +931,7 @@ Page # | Title
 
 <ins>Change in data representation:</ins> In Solution A, data representations can be changed inside individual Python modules and classes without affecting others. Nevertheless, it will be a difficult task to change the data representation in Solution B since there is no information hiding and the representation form affects all modules.
 
-<ins>Additional functionality:</ins> Object-oriented approaches are relatively disadvantageous in terms of adding new functions. According to Garlan, the simplicity and integrity of the existing modules need to hindered to add new functions. These complications also lead to possible performance issues.
+<ins>Additional functionality:</ins> Object-oriented approaches are relatively disadvantageous in terms of adding new functions. According to Garlan/Shaw, the simplicity and integrity of the existing modules need to hindered to add new functions. These complications also lead to possible performance issues.
 
 <ins>Performance:</ins> Solution B performs better as Solution A requires function calls from different classes. Likewise, class instances may consume more memory than a main program with subroutines.
 > Average task completion time (10 runs, 19 titles): 
@@ -1061,19 +1061,19 @@ and [all_placements.txt (7z)](https://github.com/tursunovJr/spalmalo-MoniCovid/b
 
 ##### Comparison
 
-| Solver            | Method            | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ----------------- | ----------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Sefa Şenlik       | Event-driven      | +                   | -                   | +                        | -           | -     |
-| Alejandro Lagunes | Pipes-and-filters | -                   | +                   | +                        | +           | +     |
+| Solution | Solver             | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| -------- | ------------------ | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| A        | Sefa Şenlik        | Event-driven        | +                   | -                   | +                        | +           | -     |
+| B        | Aleksandra Blinova | Abstract Data Types | -                   | +                   | -                        | +           | +     |
 
 ###### Reasoning
 
-<ins>Change in algorithm:</ins> To be added soon...
+<ins>Change in algorithm:</ins> For introducing new functionality, the implicit invocation (event-driven) solution works considerably well. However, it has some of the same drawbacks as the shared data method, featuring inadequate support for reuse and modification in data representation.
 
-<ins>Change in data representation:</ins> To be added soon...
+<ins>Change in data representation:</ins> In Solution B, data representations can be changed inside individual C# modules and classes without affecting others. Nevertheless, it will be a difficult task to change the data representation in Solution A since there is no information hiding (several functions use the same global *chess_board* object) and the representation form affects all modules.
 
-<ins>Additional functionality:</ins> To be added soon...
+<ins>Additional functionality:</ins> Object-oriented approaches are relatively disadvantageous in terms of adding new functions. According to Garlan/Shaw, the simplicity and integrity of the existing modules need to hindered to add new functions. These complications also lead to possible performance issues.
 
-<ins>Performance:</ins> To be added soon...
+<ins>Performance:</ins> Solution A performs better as Solution B requires function calls from different classes. Likewise, class instances may consume more memory than a main program with asynchronous methods. However, it is also worth mentioning that C# code is likely to be faster than Python implementations.
 
-<ins>Reuse:</ins> To be added soon...
+<ins>Reuse:</ins> ADD solutions usually comprise of separate classes with loose coupling; thus, reusing them for some other purpose is easier. In addition, _software development for reuse_ is also more practical with the object-oriented methodology because the piece of software in question can easily be written to function with other parts of the code through its interface. In fact, implicit invocation (event-driven) methodology can favor reuse as well, but the functions of solution A use shared data so that they can be said to be interlaced and tightly coupled.
