@@ -423,10 +423,24 @@ print_kwic(res)
 
 ##### Comparison
 
-| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Sefa Şenlik            | Abstract Data Types | +                   | -                   | +                        | +           | -     |
-| Anastasiia Namestnik   | Shared Data         | -                   | +                   | -                        | -           | +     |
+| Solution | Solver               | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| -------- | -------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| A        | Sefa Şenlik          | Abstract Data Types | -                   | +                   | -                        | -           | +     |
+| B        | Anastasiia Namestnik | Shared Data         | +                   | -                   | +                        | +           | -     |
+
+###### Reasoning
+
+<ins>Change in algorithm:</ins> Even though algorithm modifications are rather difficult in both shared data and ADD approaches, Solution B can handle changes better as it offers a simpler formula. In the case of Solution A, even if we want to form the solution title by title, it will require an overhaul of multiple classes.
+
+<ins>Change in data representation:</ins> In Solution A, data representations can be changed inside individual Python modules and classes without affecting others. Nevertheless, it will be a difficult task to change the data representation in Solution B since there is no information hiding and the representation form affects all modules.
+
+<ins>Additional functionality:</ins> Object-oriented approaches are relatively disadvantageous in terms of adding new functions. According to Garlan/Shaw, the simplicity and integrity of the existing modules need to hindered to add new functions. These complications also lead to possible performance issues.
+
+<ins>Performance:</ins> Solution B performs better as Solution A requires function calls from different classes. Likewise, class instances may consume more memory than a main program with subroutines.
+> Average task completion time (10 runs, 19 titles): 
+> Solution A = 0.0108 sec | Solution B = 0.0027 sec
+
+<ins>Reuse:</ins> As Solution A comprises of seperate classes with loose coupling, reusing them for some other purpose would be easier. Considering an instance of a passive reuse case, any other Python program can use the *make_bold* method of the *Formatter* class to output bold texts in Jupyter.
 
 #### Eight Queens Problem
 
