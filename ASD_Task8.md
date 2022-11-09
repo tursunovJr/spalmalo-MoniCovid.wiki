@@ -920,10 +920,22 @@ Page # | Title
 
 ##### Comparison
 
-| Solver       | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ------------ | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Sefa Şenlik  | Abstract Data Types | +                   | -                   | +                        | +           | -     |
-| Person 2     | Method 2            | -                   | +                   | -                        | -           | +     |
+| Solver               | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| -------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik          | Abstract Data Types | +                   | -                   | +                        | -           | +     |
+| Anastasiia Namestnik | Shared Data         | -                   | +                   | -                        | +           | -     |
+
+###### Reasoning
+
+<ins>Change in algorithm:</ins> To be added soon...
+
+<ins>Change in data representation:</ins> To be added soon...
+
+<ins>Additional functionality:</ins> To be added soon...
+
+<ins>Performance:</ins> To be added soon...
+
+<ins>Reuse:</ins> To be added soon...
 
 #### Eight Queens Problem
 
@@ -1043,11 +1055,23 @@ Discovered solutions: 92
 Checked possibilities: 16777216
 ```
 Link to [usual_suspects.txt](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/usual_suspects.txt)
-Link to [all_placements.txt (7z)](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/all_placements.7z)
+and [all_placements.txt (7z)](https://github.com/tursunovJr/spalmalo-MoniCovid/blob/ASD_Task8/all_placements.7z)
 
 ##### Comparison
 
-| Solver       | Method       | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ------------ | ------------ | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Sefa Şenlik  | Event-driven | +                   | -                   | +                        | +           | -     |
-| Person 2     | Method 2     | -                   | +                   | -                        | -           | +     |
+| Solver            | Method            | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| ----------------- | ----------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| Sefa Şenlik       | Event-driven      | +                   | -                   | +                        | -           | -     |
+| Alejandro Lagunes | Pipes-and-filters | -                   | +                   | +                        | +           | +     |
+
+###### Reasoning
+
+<ins>Change in algorithm:</ins> To be added soon...
+
+<ins>Change in data representation:</ins> To be added soon...
+
+<ins>Additional functionality:</ins> To be added soon...
+
+<ins>Performance:</ins> To be added soon...
+
+<ins>Reuse:</ins> To be added soon...
