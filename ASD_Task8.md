@@ -519,12 +519,22 @@ print_chessboard()
 
 ##### Comparison
 
-| Solver                 | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
-| ---------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
-| Sefa Şenlik            | Implicit Invocation |                     |                     |                          |             |       |
-| Anastasiia Namestnik   | Shared Data         |                     |                     |                          |             |       |
+| Solution | Solver               | Method              | Change in algorithm | Change in data rep. | Additional functionality | Performance | Reuse |
+| -------- | -------------------- | ------------------- | ------------------- | ------------------- | ------------------------ | ----------- | ----- |
+| A        | Aleksandra Blinova   | Abstract Data Types | -                   | +                   | -                        | -           | +     |
+| B        | Anastasiia Namestnik | Shared Data         | +                   | -                   | +                        | +           | -     |
 
-***
+###### Reasoning
+
+<ins>Change in algorithm:</ins> Even though algorithm modifications are rather difficult in both shared data and ADD approaches, Solution B can handle changes better as it offers a simpler formula. In the case of Solution A, even if we want to form the solution title by title, it will require an overhaul of multiple classes.
+
+<ins>Change in data representation:</ins> In Solution A, data representations can be changed inside classes (C#) without affecting others. Nevertheless, it will be a difficult task to change the data representation in Solution B since there is no information hiding and the representation form affects all modules.
+
+<ins>Additional functionality:</ins> Object-oriented approaches are relatively disadvantageous in terms of adding new functions. According to Garlan/Shaw, the simplicity and integrity of the existing modules need to hindered to add new functions. These complications also lead to possible performance issues.
+
+<ins>Performance:</ins> Solution B performs better as Solution A requires function calls from different classes. Likewise, class instances may consume more memory than a main program with subroutines.
+
+<ins>Reuse:</ins> As Solution A comprises of seperate classes with loose coupling, reusing them for some other purpose would be easier. 
 
 ### Jasur Tursunov
 
