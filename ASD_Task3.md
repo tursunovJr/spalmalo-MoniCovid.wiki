@@ -33,12 +33,11 @@ Consequently, MoniCovid will help not only be acknowledged of coronavirus spread
 **► Guest:**
 ![Value proposition canvas (Guest)](https://i.ibb.co/yh8Y5Hm/image-2022-10-05-003308463.png)
 
-
 **► User:**
 ![Value proposition canvas (User)](https://i.ibb.co/0sWK1rM/image-2022-10-05-003512847.png)
 
 **► Admin:**
-![Value proposition canvas (Administrator)](https://i.ibb.co/yRwNm0C/image-2022-10-05-003735797.png)
+![Value proposition canvas (Administrator)](https://lh6.googleusercontent.com/7-fD1U9oIS55RueTSu5D8r07yyMXPbpf4xAoPMJsCeliDs3GrFXzTcTL0AWhXvw6ZjvDFx8dLUh7ypmp4ZjZyjfKBh00hd6I0RnQPNw98igdiasISAb7WbQQGny2PE1pgv1VNWsGNS5NShLUKoDLesZoDJ-lKzorJSyD6DGcARgM8cjrxLI9KDIK0Q1ceToA=nw)
 
 ### Jobs map
 
@@ -52,4 +51,4 @@ Consequently, MoniCovid will help not only be acknowledged of coronavirus spread
 
 ### Story map
 
-![Story map](https://i.ibb.co/NyKfWRD/image-2022-10-05-004500511.png)
+![Story map](https://lh5.googleusercontent.com/mMZiaIfphYHuoQyzOTXkxoQp1AGdGP5WGgnIsCizjG_DEUuyIhB9ct_mmcAYPAbKOE53kAiezw9hwHuCk4-xVFQrSt2ON39_g7ymMoE1rhyTVEYjjS4waSpL7GKIxjjkds5A_-hj62B7f93DsH5xoKwmJEreYZSLVxuPnEtL7ueWX2TA5n1jWipSvySgKWd_=nw)
