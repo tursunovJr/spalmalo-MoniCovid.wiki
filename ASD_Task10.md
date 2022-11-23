@@ -10,7 +10,7 @@ MoniCovid is a client-server application aiming to help people track coronavirus
 
 ### Use Case Diagram 
 
-![Use case diagram](https://i.ibb.co/jw8Sqt5/image-2022-10-05-092317418.png)
+![Use case diagram](https://lh3.googleusercontent.com/pFRRfApLeh2as3f_Y_ApP4APKCa7WwTpIzNmKW-Ou4k3Dsd65hNelGeskXxIoJWFU30Uk7m5fXCH78QPQriZw3_c_PrwoIvuROlh67EV_3VE7kMPovHdYhqdVbxHq9Rf-nmPQ9H9E-l8zXMduXuWmdw4a5_x_773I2JJkHhuMQHGFXEw74XFzu2jbR0xbM6_=nw)
 
 For more detailed use cases: http://tiny.cc/task5-docs-report
 
@@ -45,3 +45,5 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 #### Database
 
 ![Database](https://lh4.googleusercontent.com/S1TdEsGpJGBcQb0nOf6Xly9FyWAfh0v7wH0d5urxAyr27YsqQpkY_CkptGs5sI_cX2Z7olWcDZ9QB8fEPu-3ROEN8imTFnx02pvqAuRzhJDvwM3uZvnl1Z49kMX2rqG5BiQW1nM0TaNN1rRa35G5SkYW8kJAe33xQSEoCWbr-cFUGMK3kBC05M1zAsHt_YIn=nw)
+
+### Solution stack
