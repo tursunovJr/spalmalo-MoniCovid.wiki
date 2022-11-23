@@ -38,7 +38,7 @@ Use cooperation use from UML2 to create a new cooperation on brokered sale, whic
 
 Suggest a sequence of interactions for brokered sale and show it on a diagram
 
-![Sequence_diagram](https://i.ibb.co/fkTWb7S/Sequence-Diagram.png)
+![Sequence_diagram](https://lh5.googleusercontent.com/j9XAF1fw2RSfPdLx2cBiKflvlDwaLySCOa7LLpgt-7schDDxIdkjsngoldZ3Vc1yhRR5vEEjvWxTDe6eK2X2fXxVLNCtQKqu5yb_U9Q1hSMx0ZjyWqs8xopmbKbHn8vl6rLAWP5IYijqTJ6JM5u417jsOopof1J-qfEeVGUhU8S8WJAgvCI4aXILtOy0I0YT=nw)
 
 
 ### Sequence diagram (Many brokers)
