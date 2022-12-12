@@ -26,25 +26,35 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 
 ### API Usage
 
-#### Registration
+#### UserDataService API
 
-![Registration](https://lh5.googleusercontent.com/EzL0LX-guxbg2_vQhkSWIti0rQ4yitbrk1NpTFPgI35qROl71LlmWvglpeXOhNL6dhXxPRa_Aq9GAEV_u9a-UUlnOVKhVq_paTyEPDnbNGbLXtcp2bs-q10eE3VyVU-Q3eO4Eo4bnrqgFou9phP42O1MMvJz6jwrnDWlMChhyv1b6IoDsLeUaqv1_rkSso4X=nw)
+![UserDataService API](https://lh6.googleusercontent.com/I3i9XrM1JC1y2LQ9Yj4iwxu5aCXAh-qkea6yV7utskWiS6BnYU7FqPGh5yVMZqf3RNqJx4ISPz_CWqM3dEBhKBm6d-LWn8ecJ_zVTD5Xjf_9rRTlFjI7ny1k8OayNMnuU2JbCrPRVRil4_6hilIjSxHiHQ=nw)
 
-#### Authorization
+##### UserDataService API (scenario)
 
-![Authorization](https://lh5.googleusercontent.com/leiY_9385GmmW0n1N2JbobvInylIYqm4c_KPWKcnAO7Wmwd5cvAZVDkf_HIJqMWjA6--OtPBuX54s0p-I0tX5e_mEF6zvfh2E90na9s_QWrTBZUmwWNpeNX_K8ts9Wv6Xlx1qfDMpHJ2DRpLoBTC5NN8ktYZAYzfdLmm-FOsJYR9EiN_kTsvefiD6TYWsNxb=nw)
+![UserDataService API Scenario](https://lh4.googleusercontent.com/QhATIK9rnN09Dv9M2fGkyJ8ZF9zpKLWnnTzPieSyUMzj0ssDtlk8J48eDg9Zf44k233hgM7kyd_rT1ReV6jP6sNcuTi8_ie3F4QBSXANSAw80eUrQVG5dIDbe99LUM_XsZUMfIol9DYVo6cno84br6ixVQ=nw)
 
-#### Profile
+#### NeighborhoodStatistics API
 
-![Profile](https://lh4.googleusercontent.com/JUwh8CCY2ZoutH58_28H3-qAHjHTIjo6kVXkLGFEK3PwKb4P1cB7Vs4DqRKlSG_exkNSvurQ-pEX4wUMycIV2u1prMQ3MaiHe2wo6-ngx4KhyVM--8qzRC4wj0KxnYh5WF6nrM-_jd8Cb51Dj_-zxRob1NCeT-8Mt0_gkpv1wFiYTsSz_UWfyjNCzpJtFE5O=nw)
+![NeighborhoodStatistics API - 1](https://lh4.googleusercontent.com/kg7Fv3fjmQah9ygeNuXp4CptskcJmgawAuWo03rskD9_7Y400FiZs7DNeq_Pct3KMIWN4_OIeAtdoqBfOo3kc-nbZTcF59oTEKWshFVtlzgQ6nedXXj-WPPcojYS4hVPRir3y1yaEN82mjkMi4A--lqRRA=nw)
 
-#### Query
+![NeighborhoodStatistics API - 2](https://lh6.googleusercontent.com/xGAhqROtjKoVkd7MYP8nOnbZEJ-BrlJzAiGtpoIEN_5tHkg91MM2VSwfgZRxMW_xrxa9oTSIYcxXuJLkMjWtpdAM7idsBBE0_09r2zSJUWcTbafv7JLu5ZcOmxHjEzxWvUYdvrCE-1yeW8Nmkk92GEV45g=nw)
 
-![Query](https://lh4.googleusercontent.com/4AmRpzvm64giyGfUkG2aG_JPtGHi0JMl3V1bXdYkLFEO1pu3WZdiRPb-yYUTz8ID_o-qdPH3Cn1dpEazF_E_Jk4jF0NxKFnbeF9xTPmGntEO3IYDa3aeC461M48JsW8N3aB3rVvU9hPrSuAI63wpcwz_r30mmQjkjkbKMD-bmhyeQD_E5dIm53yC9OD65pjM=nw)
+#### WorldStatistics API
 
-#### Database
+![WorldStatistics API](https://lh6.googleusercontent.com/Y0rjgmsn-dm5AAZinZJhr4k6iiU9Teqzza34dabFsjlfRrVXIoCsqgabWUjKsAh0lqLGNYbjd5cXR2lPgdQnoTw1PJaRYGQksNiE1FGnb0o2KtwSMXTPXxQEi0BT1a1rBAgNxDEua9YGklfqw-lTyXiumQ=nw)
 
-![Database](https://lh4.googleusercontent.com/S1TdEsGpJGBcQb0nOf6Xly9FyWAfh0v7wH0d5urxAyr27YsqQpkY_CkptGs5sI_cX2Z7olWcDZ9QB8fEPu-3ROEN8imTFnx02pvqAuRzhJDvwM3uZvnl1Z49kMX2rqG5BiQW1nM0TaNN1rRa35G5SkYW8kJAe33xQSEoCWbr-cFUGMK3kBC05M1zAsHt_YIn=nw)
+##### WorldStatistics API (scenario)
+
+![WorldStatistics API Scenario](https://lh3.googleusercontent.com/raaR7e3_1OeVKIQnL0VYTvfhNhlexVfH69W58TvimG5xiW91rzG-OsOG9msKLpCE00Cvn0SBnelOhhjsLi1YH__IV_Y3WKl_fGzM1QMnullR1MEmgA8-Y0IeIkp7i4V3YFZv7tWy1UsgE9fUDZ5Ril254w=nw)
+
+#### DataManagement API
+
+![DataManagement API](https://lh4.googleusercontent.com/4AmRpzvm64giyGfUkG2aG_JPtGHi0JMl3V1bXdYkLFEO1pu3WZdiRPb-yYUTz8ID_o-qdPH3Cn1dpEazF_E_Jk4jF0NxKFnbeF9xTPmGntEO3IYDa3aeC461M48JsW8N3aB3rVvU9hPrSuAI63wpcwz_r30mmQjkjkbKMD-bmhyeQD_E5dIm53yC9OD65pjM=nw)
+
+##### DataManagement API (scenario)
+
+![DataManagement API Scenario](https://lh4.googleusercontent.com/S1TdEsGpJGBcQb0nOf6Xly9FyWAfh0v7wH0d5urxAyr27YsqQpkY_CkptGs5sI_cX2Z7olWcDZ9QB8fEPu-3ROEN8imTFnx02pvqAuRzhJDvwM3uZvnl1Z49kMX2rqG5BiQW1nM0TaNN1rRa35G5SkYW8kJAe33xQSEoCWbr-cFUGMK3kBC05M1zAsHt_YIn=nw)
 
 ### Solution stack
 
