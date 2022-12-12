@@ -50,11 +50,11 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 
 #### DataManagement API
 
-![DataManagement API](https://lh4.googleusercontent.com/4AmRpzvm64giyGfUkG2aG_JPtGHi0JMl3V1bXdYkLFEO1pu3WZdiRPb-yYUTz8ID_o-qdPH3Cn1dpEazF_E_Jk4jF0NxKFnbeF9xTPmGntEO3IYDa3aeC461M48JsW8N3aB3rVvU9hPrSuAI63wpcwz_r30mmQjkjkbKMD-bmhyeQD_E5dIm53yC9OD65pjM=nw)
+![DataManagement API](https://lh3.googleusercontent.com/wZCueVW2_xbWluQzCjrXA9_87hsZucaYjKjYlE0Ri-cJ7-P3LdvOqCeq6H7TSU-G9PJBT_lkHCFTHAx-UbYXomxThKxLt6vsMcgyJsDDp9ZU6rz4iiVWajDmalfpj4RutOIqyYY49xrGiOy0B_8YorTiuQ=nw)
 
 ##### DataManagement API (scenario)
 
-![DataManagement API Scenario](https://lh4.googleusercontent.com/S1TdEsGpJGBcQb0nOf6Xly9FyWAfh0v7wH0d5urxAyr27YsqQpkY_CkptGs5sI_cX2Z7olWcDZ9QB8fEPu-3ROEN8imTFnx02pvqAuRzhJDvwM3uZvnl1Z49kMX2rqG5BiQW1nM0TaNN1rRa35G5SkYW8kJAe33xQSEoCWbr-cFUGMK3kBC05M1zAsHt_YIn=nw)
+![DataManagement API Scenario](https://lh5.googleusercontent.com/Lqde_7WWM2JQfXKY09Xi_bBO1do4leQCDMcjWrKOAhjmto-6dm0iBDY9qtK7hxSArqDucT07IePJ7bWnyb549PbzdL3Gf3wnT3y7J3Yzn6H5L98oA_MDF1A_xJW3T1z0xKQjWjSR6zQHaNWgRilbEJx66A=nw)
 
 ### Solution stack
 
