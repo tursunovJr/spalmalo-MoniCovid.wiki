@@ -47,3 +47,22 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 ![Database](https://lh4.googleusercontent.com/S1TdEsGpJGBcQb0nOf6Xly9FyWAfh0v7wH0d5urxAyr27YsqQpkY_CkptGs5sI_cX2Z7olWcDZ9QB8fEPu-3ROEN8imTFnx02pvqAuRzhJDvwM3uZvnl1Z49kMX2rqG5BiQW1nM0TaNN1rRa35G5SkYW8kJAe33xQSEoCWbr-cFUGMK3kBC05M1zAsHt_YIn=nw)
 
 ### Solution stack
+
+| Implementation            |          |
+| ------------------------- | -------- |
+| API Definition            | OpenAPI  |
+| Connection server for API | Gunicorn |
+| Application framework     | Flask    |
+| Serialization             | XML      |
+
+| Testing tools |
+| ------------- |
+| PyTest        |
+| DbFit         |
+
+| Operations              |                |
+| ----------------------- | -------------- |
+| Application initializer | Cookiecutter   |
+| Code build              | PyBuilder      |
+| CI/CD pipeline          | Github Actions |
+| Delivery method         | Docker         |
