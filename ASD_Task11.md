@@ -18,33 +18,35 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 
 ![Updated Service Diagram](https://lh4.googleusercontent.com/6jL6vMWL48AuWQqL0FFwmSxxSQ-OyfTnMVol-uBVvYdfze43Onuu7iCXg5ktQn4Or-NKxQxOqUE-OcqHjpgnR3vwv-SppsOFuWyas6dSfAwJXDUjJnVDbIKE7fxvHU2xeIIkSDhtugKaA6DwJJlLGojcNrYjtmvpscL_yD7tQGJoZ40Xf9Cqf3XRfdQ3j9JW=nw)
 
-### WorldStatistics Microservice
+### Microservices
 
-#### Class Diagram
+#### WorldStatistics Microservice
+
+##### Class Diagram
 
 ![WorldStatistics - Class Diagram](https://lh4.googleusercontent.com/XBLep6-XzP_kglgB63fdAPKiyJJU-tIqHVUp4e_p0P_JXOJkH8oY9gDQPdDrpgvN5DztbakG7Zl7rWs7p89nCpC_764bcj9jVOcwqDFqT9zFiSypPnOlE49__JwUgvq3eCMG8IAYvhWcwxM6DRQLUZ4Qdjcr6bLpJQ7OvR-G0XlzdylMwRkbv94jKlB2LW0W=nw)
 
-#### Physical Schema
+##### Physical Schema
 
 ![WorldStatistics - Physical Schema](https://lh3.googleusercontent.com/FSWsNaBk3VUXMG6Y_WJ_fuksl3TUcrrngsHSQ6cfahv8KuJyIQmSgPrH28U4w47JthhRL_3bB7Yqsfaxe9qNG7pzTTdJsONyggKHsdXalpTpIGEtN3Arwt_9yY6tkrS_emnq5iHsozmsKAP1dB9QLys-655A_q5vbD1fAXD60KAhRz-m2FUf1BidIeOUaw_J=nw)
 
-### NeighborhoodStatistics Microservice
+#### NeighborhoodStatistics Microservice
 
-#### Class Diagram
+##### Class Diagram
 
 ![NeighborhoodStatistics - Class Diagram](https://lh4.googleusercontent.com/iLB9mdhWvJ970iF1OtN8J73nMLlyAtYQz8Ht3Oun26TsGBMbjG0Vo_T1oKqRRMr7wXXS6h2Zjz9_K0hy0ju2OAk-8Nhqs8b455yOGEdrLRZPeFPIT9C1YLM0PYeNf9mACoqrNQxbAw_O3eJ4-cda8PTaXlofAPmaKvy7Yz7F8P01PtK9n2PWp_KTqmvsRC1e=nw)
 
-#### Physical Schema
+##### Physical Schema
 
 ![NeighborhoodStatistics - Physical Schema](https://lh4.googleusercontent.com/FlLlYY007o1Ok_62q0-8b611qEIdEpUXU_19Z3AXork5xx0GRlPBfW-U32bX4f9pGj0Ef7kNXL6w8nNjPKAsyTpAdGR5qTkxNgWfCZqHaZ3kwc0sscYkH1pFce-xpWZajvXaSZ-kxT5sHcXAtnqL68V7NdUcpfiVhlk8yceOLzU18T6R51-OTtA99-wN67Y0=nw)
 
-### DataManagement Microservice
+#### DataManagement Microservice
 
-#### Class Diagram
+##### Class Diagram
 
 ![DataManagement - Class Diagram](https://lh5.googleusercontent.com/SSjU1OmvHJjaA5yfOh8ZPY3FoAgpGlmez2mC2cT9wEukfUu6t-R8OYsaSY43CWbk_l4XNj9nw9e2bsX3FpHllEDmz-LmZXPlFeW7pt3ULgQvPhJlSQ9D-pIYJlFzztmEc8RGf7gZFFsAxNkKTUn51iWiJ2y7p9d3UWdi3RfxII1fuakru_KlPn6Q31RFnnE_=nw)
 
-#### Physical Schema
+##### Physical Schema
 
 ```sql
 CREATE TABLE IF NOT EXISTS log(
@@ -59,13 +61,13 @@ CREATE TABLE IF NOT EXISTS log(
 
 ![DataManagement - Physical Schema](https://lh6.googleusercontent.com/Fu0-rYomV813DQ6EOG7CkDbnfVMZg4qjpAJg1MWCgDKRv3C6CYXiZ-nDlFh9VLgtFIAp5W1lelnIvNpuCKAnYgNK7zBVWCWHkPEk8Ueo-u30DfiP8TM-YuU_QR2U5-3NKwxu47P0p1fEDmTNt1wC8YtsdhU8m_C1Ah7tzRNQ1Bv2trXw0UD9ritPXesQv29z=nw)
 
-### UserDataService Microservice
+#### UserDataService Microservice
 
-#### Class Diagram
+##### Class Diagram
 
 ![UserDataService - Class Diagram](https://lh5.googleusercontent.com/qlTCTCHledJ8gDo-poiRHGW8qGXAUgzVfBKeVUvNgQt47pGtrjPffDQrC6MsPofTl6leX_HdppVS1aygnOo3U-Ts4J1seJdbmMPh73ubcdmPK6f_xZ6EeOjhxodAlKW2Tfo7bmt-DVb-7O8Cq3V2UZVmQNkZWapOIimn0clzczRD_zil7qdyCIHY-3UNhF99=nw)
 
-#### Physical Schema
+##### Physical Schema
 
 ![UserDataService - Physical Schema](https://lh3.googleusercontent.com/hZQd6ADs2q4FPOMEsiDSbRC9EkfZe1c8Z3CkgpYb7ZrWTBRxRFJYqzuVT2z4seOZz3zLTnW0zXtXgUHNuVI59nwJyVCL67vA5SOkYVUXdwhOE4vxpW_fOKMJvYF_85WPKrmeDTyw6N6gVGDQC3tc-NEy0jA4lUXAUdueVlX3cv19ZTmYQIZEqO00ti9xD2iX=nw)
 
