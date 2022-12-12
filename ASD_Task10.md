@@ -22,8 +22,6 @@ For more detailed use cases: http://tiny.cc/task5-docs-report
 
 ![Service diagram](https://lh6.googleusercontent.com/2Gk0-gOFZ_7ieBEhb5LCGz9Pip5zEPVuMnRHZRtVSbyYDyiANHXfEcCp8sSM1ajIqjkupfRNifzCHlI-sb1exvj7f7V523e8j8IXKXSW5m4Hkk5l3GcwZgoVOrRDfDYAt29DDAuUFEyBcjjNnd07AWL3_6l7NYCgE9AJO85oLOXNkVOXDebizxtpybjNmSfm=nw)
 
-### Open API
-
 ### API Usage
 
 #### UserDataService API
